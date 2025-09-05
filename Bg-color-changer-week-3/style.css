@@ -1,0 +1,74 @@
+.colors {
+    display: flex;
+    gap: 2rem;
+}
+
+#red {
+    background-color: red;
+    width: 150px;
+    height: 50px;
+    border-radius: 1rem;
+    color: white;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+#green {
+    background-color: green;
+    width: 150px;
+    height: 50px;
+    border-radius: 1rem;
+    color: white;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+#blue {
+    background-color: blue;
+    width: 150px;
+    height: 50px;
+    border-radius: 1rem;
+    color: white;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+#orange {
+    background-color: orange;
+    width: 150px;
+    height: 50px;
+    border-radius: 1rem;
+    color: white;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+#yellow {
+    background-color: yellow;
+    width: 150px;
+    height: 50px;
+    border-radius: 1rem;
+    color: black;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+#indigo {
+    background-color: indigo;
+    width: 150px;
+    height: 50px;
+    border-radius: 1rem;
+    color: white;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+#violet {
+    background-color: violet;
+    width: 150px;
+    height: 50px;
+    border-radius: 1rem;
+    color: white;
+    font-size: 2rem;
+    font-weight: bolder;
+}
